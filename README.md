@@ -42,7 +42,7 @@ listing prices and market prices.
 
 ## Project Deliverable
 
-[Download the Financial Valuation Model](IPO_Autopsy_Valuation_Model.xlsx)
+[Download the Financial Valuation Model](https://github.com/aksh1tkumar/IPO-Autopsy/blob/main/IPO_Autopsy_valuation_model.xlsx)
 
 ## Disclaimer
 
